@@ -14,6 +14,6 @@ LibellID est un projet d'application mobile (iOS et Android) qui a pour but de f
 - npm installé
 - ionic 2 installé
 - cordova installé
-- 
+
 
 ##Réalisation
