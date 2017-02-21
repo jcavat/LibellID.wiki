@@ -10,5 +10,10 @@ LibellID est un projet d'application mobile (iOS et Android) qui a pour but de f
 ###Maquettes de l'application
 ![Maquettes LibellID](https://github.com/kodeiine/LibellID/blob/master/divers/maquettesLibellid.png)
 ##Installation
+###Prérequis
+- npm installé
+- ionic 2 installé
+- cordova installé
+- 
 
 ##Réalisation
