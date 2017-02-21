@@ -8,7 +8,7 @@ LibellID est un projet d'application mobile (iOS et Android) qui a pour but de f
 
 ##Conception
 ###Maquettes de l'application
-![Maquettes LibellID](#)
+![Maquettes LibellID](https://github.com/kodeiine/LibellID/blob/master/divers/maquettesLibellid.png)
 ##Installation
 
 ##Réalisation
