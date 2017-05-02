@@ -145,4 +145,23 @@ Pour ajouter une libellule, ajouter un objet à ce tableau (enlever les commenta
       "distributionMap": "carte.png" //fichier à placer dans `src/assets/img`
       }
 ## Ajout de critères
-
+Les critères se trouvent à la fin du fichier `src/assets/data/libellID.json`
+Pour ajouter un nouveau critère, ajouter un nouvel objet au tableau `criteria`
+*     {
+      "name": "Taille du milieu aquatique",
+      "values":[
+        {
+          "name": "Une voiture ou moins",
+          "icon": "icon.png"
+        },
+        {
+          "name": "Plus grand qu'une voiture",
+          "icon": "icon.png"
+        }
+      ]
+      }
+Pour ajouter une nouvelle valeur à un critère, ajouter un nouvel objet au tableau `values` du critère concerné
+*       {
+          "name": "Une voiture ou moins",
+          "icon": "icon.png"
+        }
