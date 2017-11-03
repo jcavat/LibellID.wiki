@@ -170,12 +170,16 @@ Pour ajouter une nouvelle valeur à un critère, ajouter un nouvel objet au tabl
 Pour que le contrôle du fichier libellID.json se fasse, il faut faire la ligne suivante à la racine du projet.
 
 Execute le parser
+
 `npm run-script parser`
 Execute le parser avant ionic serve
+
 `npm run-script parser_serve`
 Execute le parser avant ionic run ou ionic build with android
+
 `npm run-script parser_run android`
 `npm run-script parser_build android`
 Execute le parser avant ionic run ou ionic build with IOS
+
 `npm run-script parser_run ios`
 `npm run-script parser_build ios`
