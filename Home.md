@@ -168,4 +168,5 @@ Pour ajouter une nouvelle valeur à un critère, ajouter un nouvel objet au tabl
 
 ## Lancer la commande pour la vérification de libellID.json
 Pour que le contrôle du fichier libellID.json se fasse, il faut faire la ligne suivante à la racine du projet.
+
 `npm run-script parser`
