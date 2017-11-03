@@ -170,3 +170,6 @@ Pour ajouter une nouvelle valeur à un critère, ajouter un nouvel objet au tabl
 Pour que le contrôle du fichier libellID.json se fasse, il faut faire la ligne suivante à la racine du projet.
 
 `npm run-script parser`
+`npm run-script parser_serve`
+`npm run-script parser_run android`
+`npm run-script parser_build android`
