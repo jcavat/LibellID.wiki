@@ -166,14 +166,6 @@ Pour ajouter une nouvelle valeur à un critère, ajouter un nouvel objet au tabl
           "icon": "icon.png"
         }
 
-## Lancer les commandes avec la vérification de libellID.json
-Pour que le contrôle du fichier libellID.json se fasse avant d'exécuter les commandes ionic, il faut faire la ligne suivante.
-`./control.sh Commande`
-
-Exemples:
-
-`./control.sh ionic serve`
-
-`./control.sh ionic cordova run android`
-
-`./control.sh ionic cordova build android`
+## Lancer la commande pour la vérification de libellID.json
+Pour que le contrôle du fichier libellID.json se fasse, il faut faire la ligne suivante à la racine du projet.
+`npm run-script parser`
