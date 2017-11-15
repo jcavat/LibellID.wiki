@@ -166,34 +166,6 @@ Pour ajouter une nouvelle valeur à un critère, ajouter un nouvel objet au tabl
           "icon": "icon.png"
         }
 
-## Lancer la commande pour la vérification de libellID.json
-Pour que le contrôle du fichier libellID.json se fasse, il faut faire la ligne suivante à la racine du projet.
-
-Execute le parser
-
-`npm run-script parser`
-
-Execute le parser avant ionic serve
-
-`npm run-script parser_serve`
-
-Execute le parser avant ionic run ou ionic build with android
-
-`npm run-script parser_run android`
-
-`npm run-script parser_build android`
-
-Execute le parser avant ionic run ou ionic build with IOS
-
-`npm run-script parser_run ios`
-
-`npm run-script parser_build ios`
-
-
-
-
-
-
 ## Exécution du parser sur Windows
 
 ### 1. Installation
@@ -259,3 +231,26 @@ npm run parser
 - S&#39;il y a une erreur dans le fichier «.json » on aura une erreur qui ressemble à l&#39;image ci-dessous
 
 ![ParserError](https://github.com/kodeiine/LibellID/blob/master/divers/ParserError.png)
+
+## Différente commande pour la vérification de libellID.json
+Pour que le contrôle du fichier libellID.json se fasse, il faut faire la ligne suivante sur le fichier courant du projet.
+
+Execute le parser
+
+`npm run-script parser`
+
+Execute le parser avant ionic serve
+
+`npm run-script parser_serve`
+
+Execute le parser avant ionic run ou ionic build with android
+
+`npm run-script parser_run android`
+
+`npm run-script parser_build android`
+
+Execute le parser avant ionic run ou ionic build with IOS
+
+`npm run-script parser_run ios`
+
+`npm run-script parser_build ios`
