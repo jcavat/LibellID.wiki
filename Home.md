@@ -220,11 +220,11 @@ Cliquez sur le lien Paramètres système avancés.
 
 Cliquez sur Variables d&#39;environnement. Dans la section Variables utilisateur cliquez sur Path comme ci-dessous.
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![EnvVar1 LibellID](https://github.com/kodeiine/LibellID/blob/master/divers/EnvVar1.png)
 
 Ensuite, cliquez sur nouveau et entrer le chemin où se situe le dossier python que vous avez installé, le chemin devrait s&#39;ajouter comme ci-dessous, puis cliquez sur ok.
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![EnvVar2 LibellID](https://github.com/kodeiine/LibellID/blob/master/divers/EnvVar2.png)
 
 ## 4.Ouvrir Node.js command prompt
 
@@ -254,8 +254,8 @@ npm run parser
 
 - S&#39;il y a pas d&#39;erreur dans le fichier «.json » on aura une erreur qui ressemble à l&#39;image ci-dessous
 
- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![ParserNoError](https://github.com/kodeiine/LibellID/blob/master/divers/ParserNoError.png)
 
 - S&#39;il y a une erreur dans le fichier «.json » on aura une erreur qui ressemble à l&#39;image ci-dessous
 
-XXXXXXXXXXXXXXXXXXXXXXXX
+![ParserError](https://github.com/kodeiine/LibellID/blob/master/divers/ParserError.png)
