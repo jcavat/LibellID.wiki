@@ -232,7 +232,7 @@ npm run parser
 
 ![ParserError](https://github.com/kodeiine/LibellID/blob/master/divers/ParserError.png)
 
-## Différente commande pour la vérification de libellID.json
+## Différentes commandes pour la vérification de libellID.json
 Pour que le contrôle du fichier libellID.json se fasse, il faut faire la ligne suivante sur le fichier courant du projet.
 
 Execute le parser
