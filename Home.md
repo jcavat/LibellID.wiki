@@ -194,9 +194,9 @@ Execute le parser avant ionic run ou ionic build with IOS
 
 
 
-# Exécution du parser sur Windows
+## Exécution du parser sur Windows
 
-## 1.Installation
+### 1. Installation
 
 Installer les logicielles suivants.
 
@@ -204,7 +204,7 @@ Installer les logicielles suivants.
 - Git Bash
 - Python
 
-## 2.Téléchargement du projet
+### 2. Téléchargement du projet
 
 Aller sur le lien suivant et le téléchargement se lancera automatiquement.
 
@@ -212,7 +212,7 @@ Aller sur le lien suivant et le téléchargement se lancera automatiquement.
 
 Ensuite, il faut extraire le fichier . « .zip » sur le bureau.
 
-## 3.Ajouter la variable d&#39;environnement python pour Windows 10 et Windows 8
+### 3. Ajouter la variable d&#39;environnement python pour Windows 10 et Windows 8
 
 Dans Rechercher, lancez une recherche et sélectionnez : Système (Panneau de configuration)
 
@@ -226,11 +226,11 @@ Ensuite, cliquez sur nouveau et entrer le chemin où se situe le dossier python 
 
 ![EnvVar2 LibellID](https://github.com/kodeiine/LibellID/blob/master/divers/EnvVar2.png)
 
-## 4.Ouvrir Node.js command prompt
+### 4. Ouvrir Node.js command prompt
 
 Aller sur le menu démarrer et rechercher le programme « Node.js command prompt » et lancer le.
 
-## 5.Naviguer dans Node.js command prompt
+### 5. Naviguer dans Node.js command prompt
 
 Il faut que l&#39;on se situe dans le fichier courrant de LibellID, pour cela il faut tapper la commande suivante dans Node.js command prompt :
 
@@ -238,13 +238,13 @@ cd Desktop/LibellId-master
 
 Normalement il devrait êtres écrit : C:\Users\VOTRE\_USERNAME\Desktop\LibellID-master&gt;
 
-## 6.Installer les nodes modules
+### 6. Installer les nodes modules
 
 Il faut ensuite taper la commande suivante :
 
 npm install
 
-## 7.Execution du parser
+### 7. Execution du parser
 
 Pour exécuter le parser à n&#39;importe quel moment il faut exécuter la commande suivante dans le chemin courant du projet avec Node.js command prompt.
 
