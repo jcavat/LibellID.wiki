@@ -188,3 +188,74 @@ Execute le parser avant ionic run ou ionic build with IOS
 `npm run-script parser_run ios`
 
 `npm run-script parser_build ios`
+
+
+
+
+
+
+# Exécution du parser sur Windows
+
+## 1.Installation
+
+Installer les logicielles suivants.
+
+- NodeJS
+- Git Bash
+- Python
+
+## 2.Téléchargement du projet
+
+Aller sur le lien suivant et le téléchargement se lancera automatiquement.
+
+[https://github.com/jcavat/LibellID/archive/master.zip](https://github.com/jcavat/LibellID/archive/master.zip)
+
+Ensuite, il faut extraire le fichier . « .zip » sur le bureau.
+
+## 3.Ajouter la variable d&#39;environnement python pour Windows 10 et Windows 8
+
+Dans Rechercher, lancez une recherche et sélectionnez : Système (Panneau de configuration)
+
+Cliquez sur le lien Paramètres système avancés.
+
+Cliquez sur Variables d&#39;environnement. Dans la section Variables utilisateur cliquez sur Path comme ci-dessous.
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+Ensuite, cliquez sur nouveau et entrer le chemin où se situe le dossier python que vous avez installé, le chemin devrait s&#39;ajouter comme ci-dessous, puis cliquez sur ok.
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+## 4.Ouvrir Node.js command prompt
+
+Aller sur le menu démarrer et rechercher le programme « Node.js command prompt » et lancer le.
+
+## 5.Naviguer dans Node.js command prompt
+
+Il faut que l&#39;on se situe dans le fichier courrant de LibellID, pour cela il faut tapper la commande suivante dans Node.js command prompt :
+
+cd Desktop/LibellId-master
+
+Normalement il devrait êtres écrit : C:\Users\VOTRE\_USERNAME\Desktop\LibellID-master&gt;
+
+## 6.Installer les nodes modules
+
+Il faut ensuite taper la commande suivante :
+
+npm install
+
+## 7.Execution du parser
+
+Pour exécuter le parser à n&#39;importe quel moment il faut exécuter la commande suivante dans le chemin courant du projet avec Node.js command prompt.
+
+npm run parser
+
+/ ! \  Si vous êtes plus dans le chemin courant, il faut reprendre à partir de l&#39;étape 4.
+
+- S&#39;il y a pas d&#39;erreur dans le fichier «.json » on aura une erreur qui ressemble à l&#39;image ci-dessous
+
+ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+- S&#39;il y a une erreur dans le fichier «.json » on aura une erreur qui ressemble à l&#39;image ci-dessous
+
+XXXXXXXXXXXXXXXXXXXXXXXX
